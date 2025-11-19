@@ -1,0 +1,27 @@
+
+routers
+usuario.
+file.
+archivos.
+estructura de las interfaces
+interface usuario{
+    id number;
+    profile string; //opcional
+    nombre string;
+    correo string;
+    password string;
+    files ;
+
+}
+
+interface file{
+    id_File number; 
+    nombre string;   //opcional
+}
+
+botones en el Main:
+1. boton guardar;
+2. boton ejecutar/run;
+3. menu desplegable; 
+4. menú
+

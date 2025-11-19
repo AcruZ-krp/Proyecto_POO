@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jarCRAFTcode</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="https://kit.fontawesome.com/9d3566262e.js" crossorigin="anonymous"></script>
+    <style>
+        
+      </style>
+
+</head>
+<body>
+   
+    <nav id="encabezado">
+        <div><img src="assets/img/logo_fachJS.png" alt="">
+        </div>
+        <div id="divFachJS">
+            <img src="assets/img/fachJS.png" alt="">
+        </div>
+        
+        <button id="botonIniciarSesion" type="button" class="btn btn-secondary btn-lg">Iniciar Sesion</button>
+    </nav>
+    <section id="seccionRegistrame">
+        <section id="formularioRegistrarme">
+            <h1>Iniciando Sesion</h1>
+            <span>Nombre</span>
+            <input class="control caja-texto" type="text" placeholder="">
+            <span>Correo</span>
+            <input class="control caja-texto" type="text" placeholder="">
+            <span>Password</span>
+            <input class="control caja-texto"  type="password" placeholder="">
+            <span>Verifique Password</span>
+            <input class="control caja-texto"  type="password" placeholder=" ">
+            
+            <button id="botonRegistrarme" type="button" class="btn btn-secondary btn-lg">Registrase</button>
+            
+        </section>
+    </section>
+    <section id="seccionIniciarSesion">
+        <section id="formularioIniciarSesion">
+            <img src="assets/img/log-in.png" alt="">
+            <br>
+            <br>
+            <span>Correo</span>
+            <input class="c
+            
+            ontrol caja-texto" type="text" placeholder="">
+            <span>Password</span>
+            <input id="inputPasswordIS" class="control caja-texto"  type="password" placeholder="">
+            <span id="spanOlvidastePassword">olvidaste tu password</span>
+            
+            
+            <button id="botonRegistrarme" type="button" class="btn btn-secondary btn-lg">Registrase</button>
+            
+        </section>
+    </section>
+    <section id="seccionElegirPlan">
+        <div id="divPlanesCont" class="container-fluid"> 
+            <div id="contenPlanes" class="row">
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-8 ">
+                    <div class="divPlanes">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia animi nemo numquam ducimus quas natus maxime odit sint maiores corporis.
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-8 ">
+                    <div class="divPlanes" >
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia animi nemo numquam ducimus quas natus maxime odit sint maiores corporis.
+                    </div>
+                </div>
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-8">
+                    <div class="divPlanes divPlanesGratis"> 
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia animi nemo numquam ducimus quas natus maxime odit sint maiores corporis.
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+    <section id="SeccionEscribirCodigo">
+        <div id="divEscribirCodigo" class="container-fluid"> 
+            <div id="contenCodigo" class="row">
+                <div class="col-xl-4 col-lg-4 col-md-6 col-sm-8 ">
+                    <h3>HTML</h3>
+                    <textarea id="htmlTexTarea"></textarea>
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-6 col-sm-8 ">
+                    <h3>CSS</h3>
+                    <textarea id="cssTexTarea"></textarea>
+
+                </div>
+                <div class="col-xl-4 col-lg-4 col-md-6 col-sm-8">
+                    <h3>JS</h3>
+                    <textarea id="jsTexTarea"></textarea>
+                </div>
+                
+            </div>
+        <button onclick="run()">Ejecutar</button>
+        <h3>Resultado</h3>
+        <iframe id="output" srcdoc="<p>EScribe Algo</p>"></iframe>
+
+        
+
+        
+    </section>
+    
+    <script src="assets/js/controlador.js"></script>   
+</body>
+</html>
