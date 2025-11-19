@@ -1,0 +1,19 @@
+bueno chavos aquí van a escribir de la siguiente forma
+
+version n.q
+nombre fecha y hora
+cambios que hicieron 1 por 1, en que documento y que líneas texto
+
+ejemplo (cambie el color de el fondo,
+documeto estilos.css
+lineas 3-10)
+
+
+y por cada cambio general hacen un parrafo asi para llevar un orden
+
+actualizaciones
+
+version 1.0 18/11/25
+se inicio el frontend documentos index.html
+se agregaron estilos.css controlador.datos.js
+
